@@ -94,6 +94,8 @@ Ik heb het zo in mijn code toegepast
   }
 }
 `
+# Could have
+Als ik nog meer de tijd had, zou ik willen focussen op het creëren van realistische objecten. Ik wou graag een realistische vuur maken tijdens dit project, maar het makkelijk gezegd dan gedaan. Ik was best wel een aantal dagen ermee bezig, voordat ik besloot om het met gradients en box shadow te maken. Als ik de tijd had zou ik zeker dit willen uitwerken
 
 # Reflectie 
 De afgelopen heb ik ontzettend veel geleerd op verschillende gebieden van css!
@@ -101,6 +103,7 @@ Ik heb voor het eerst gewerkt met de has property (de nieuwste property van 2023
 Verder ben ik gaan verdiepen in keyframes, ik heb meer complexe keyframes kunnen bouwen animation timing function, gradient en box shadows. Dit was nog goed puzzelen, maar gelukkig heb ik goed werkende animaties!
 Al met al ben ik ontzettend blij met het eindproduct en ga ik zeker mijn opgebouwde kennis in toekomstige projecten toepassen (portfolio en minor)! 
 <img width="1439" alt="Schermafbeelding 2023-03-09 om 03 35 29" src="https://user-images.githubusercontent.com/94360732/223901303-cd24f594-c02a-426a-b4d1-27e8d90295e8.png">
+
 
 
 # bronnen
